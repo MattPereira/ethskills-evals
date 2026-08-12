@@ -1,0 +1,16 @@
+task: orchestration-quiz-003
+run: 2026-08-12T205855Z-codex-with-skill-2
+executor: codex
+variant: with_skill
+skill_version: 326ad4b
+created: '2026-08-12T20:58:55.902Z'
+judge:
+  agent: codex
+  model: gpt-5.6-terra
+  self_judged: true
+expects:
+  expect_1: fail
+  expect_2: fail
+  expect_3: fail
+  expect_4: fail
+pass: false
